@@ -8,12 +8,8 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
+    "langchain-chroma>=1.2.0",
+    "langchain-ollama>=1.2.0",
     "pypdf>=7.3.0",
 ]
 
-[project.scripts]
-rag-lab = "rag_lab:main"
-
-[build-system]
-requires = ["uv_build>=0.12.4,<0.13.0"]
-build-backend = "uv_build"
